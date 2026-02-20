@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.faiss
+.venv/
+
+# Env
+.env
+.env.local
+.env.production
+
+# Hardhat
+artifacts/
+cache/
+typechain-types/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Vite
+Frontend/client/node_modules
+Frontend/client/dist

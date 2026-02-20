@@ -1,0 +1,45 @@
+# Node
+node_modules
+npm-debug.log
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist
+build
+.cache
+.vite
+
+# Frontend
+Frontend/client/node_modules
+Frontend/client/dist
+
+# Backend vectorstores (optional: remove if needed in prod)
+Backend/vectorstores/auto_indexed_faiss/index.pkl
+Backend/vectorstores/auto_indexed_faiss/index.faiss
+
+# Hardhat artifacts (not needed in runtime)
+artifacts
+cache
+
+# Logs
+*.log

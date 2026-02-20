@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  odin-backend:
+    build:
+      context: ./Backend
+      dockerfile: Dockerfile
+    container_name: odin-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./Backend/.env
+    volumes:
+      - ./Backend/vectorstores:/app/vectorstores
+      - ./Backend/data:/app/data
+    restart: unless-stopped
